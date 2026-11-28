@@ -17,7 +17,7 @@ erl_crash.dump
 *.ez
 
 # Ignore package tarball (built via "mix hex.build").
-wifi_wiz-*.tar
+avm_wifi_setup-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
@@ -25,5 +25,5 @@ wifi_wiz-*.tar
 .elixir_ls/
 
 priv.avm 
-wifi_wiz.avm 
+avm_wifi_setup.avm 
 deps.avm
